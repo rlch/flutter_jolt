@@ -1,0 +1,20 @@
+[package]
+name = "flutter_jolt"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "staticlib"]
+
+[dependencies]
+jolt_core = "0.1"
+flutter_rust_bridge = "=2.11.1"
+futures = { version = "0.3", default-features = false, features = ["executor"] }
+
+[dependencies.jolt]
+version = "0.1"
+package = "jolt_rs"
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(frb_expand)'] }

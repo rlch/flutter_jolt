@@ -1,0 +1,8 @@
+[workspace]
+resolver = "2"
+members = ["rust"]
+
+# Use patched FRB fork with wasm-bindgen 0.2.114+ compatibility
+[patch.crates-io]
+flutter_rust_bridge = { git = "https://github.com/rlch/flutter_rust_bridge.git", branch = "master" }
+flutter_rust_bridge_macros = { git = "https://github.com/rlch/flutter_rust_bridge.git", branch = "master" }
